@@ -1,15 +1,416 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Legal Solution</title>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-- daisyUI cdn-->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- custom css -->
+    <style>
+        .title-font {
+            font-family: "EB Garamond", serif;
+        }
+
+        .main-font {
+            font-family: "Poppins", sans-serif;
+        }
+    </style>
 </head>
-<body>
-    <header></header>
-    <mail>
-        <h1>Welcome</h1>
-    </mail>
-    <footer></footer>
+
+<body class="main-font">
+    <header class="lg:max-w-[1170px] mx-auto">
+        <!-- navbar -->
+        <nav class="mt-6">
+            <div class="navbar bg-base-100 shadow-sm">
+                <div class="navbar-start">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="0"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                            <li><a>Item 1</a></li>
+                            <li>
+                                <a>Parent</a>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </li>
+                            <li><a>Item 3</a></li>
+                        </ul>
+                    </div>
+                    <img src="./images/logo2.png" alt="">
+                </div>
+                <div class="navbar-center hidden lg:flex">
+                    <ul class="menu menu-horizontal px-1 space-x-5">
+                        <li><a>Home</a></li>
+                        <li>
+                            <details>
+                                <summary>Services</summary>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>Cases</summary>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>Blog</summary>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </details>
+                        </li>
+                        <li>
+                            <details>
+                                <summary>Contact Us
+                                </summary>
+                                <ul class="p-2">
+                                    <li><a>Submenu 1</a></li>
+                                    <li><a>Submenu 2</a></li>
+                                </ul>
+                            </details>
+                        </li>
+                    </ul>
+                </div>
+                <div class="navbar-end">
+                    <a class="btn bg-[#B68C5A] text-white">Button</a>
+                </div>
+            </div>
+        </nav>
+        <!-- hero section -->
+        <div class="hero h-[550px] mt-10" style="background-image: url(./images/banner.png);">
+            <div class="hero-overlay"></div>
+            <div class="hero-content text-neutral-content text-center">
+                <div class="">
+                    <div class="space-y-8">
+                        <h1 class="text-7xl font-extrabold title-font">We Provide Effective <br> Legal Solutions</h1>
+                        <p class="">
+                            There are many variations of passages of Lorem Ipsum available, but the majority <br> have
+                            suffered alteration in some form, by injected humour.
+                        </p>
+                    </div>
+                    <div class="mt-8">
+                        <label class="input">
+                            <svg class="h-[1em] opacity-100" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none"
+                                    stroke="blue">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.3-4.3"></path>
+                                </g>
+                            </svg>
+                            <input type="search" required placeholder="Search" class="text-blue-500" />
+                        </label>
+                        <button class="btn bg-[#B68C5A] text-white border-none">Search</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="lg:max-w-[1170px] mx-auto ">
+        <!-- the legal area -->
+        <div class="my-20">
+            <div class="max-w-3xl mx-auto text-center space-y-5 mb-20">
+                <h1 class="text-5xl font-extrabold title-font text-zinc-800">The Legal</h1>
+                <p class="text-gray-500">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci minus quam
+                    ullam nihil vero corporis sed libero omnis unde numquam doloremque culpa, </p>
+            </div>
+            <div class="grid grid-cols-1 gap-5 px-5 md:px-0 md:gap-0 md:grid-cols-2 lg:grid-cols-3">
+                <div
+                    class="text-center space-y-5 border-1 rounded md:rounded-none md:border-0 md:border-b-1 md:border-r-1 border-gray-300 p-16">
+                    <img class="mx-auto" src="./images/business.png" alt="">
+                    <h1 class="text-4xl font-extrabold text-zinc-700 title-font">Business Law</h1>
+                    <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus
+                        deleniti et quas numquam explicabo magni accusantium animi placeat qui! Quis.</p>
+                    <img class="mx-auto" src="./images/Frame.png" alt="">
+                </div>
+                <div
+                    class="text-center space-y-5 border-1 rounded md:rounded-none md:border-0 md:border-b-1 lg:border-r-1 border-gray-300 p-16">
+                    <img class="mx-auto" src="./images/criminal.png" alt="">
+                    <h1 class="text-4xl font-extrabold text-zinc-700 title-font">Criminal Law</h1>
+                    <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus
+                        deleniti et quas numquam explicabo magni accusantium animi placeat qui! Quis.</p>
+                    <img class="mx-auto" src="./images/Frame.png" alt="">
+                </div>
+                <div
+                    class="text-center space-y-5 border-1 rounded md:rounded-none md:border-0 md:border-b-1 md:border-r-1 lg:border-r-0  border-gray-300 p-16">
+                    <img class="mx-auto" src="./images/child.png" alt="">
+                    <h1 class="text-4xl font-extrabold text-zinc-700 title-font">Chile Support</h1>
+                    <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus
+                        deleniti et quas numquam explicabo magni accusantium animi placeat qui! Quis.</p>
+                    <img class="mx-auto" src="./images/Frame.png" alt="">
+                </div>
+                <div
+                    class="text-center space-y-5 border-1 rounded md:rounded-none md:border-0 lg:border-r-1 md:border-b-1 lg:border-b-0 border-gray-300 p-16">
+                    <img class="mx-auto" src="./images/education.png" alt="">
+                    <h1 class="text-4xl font-extrabold text-zinc-700 title-font">Education Law</h1>
+                    <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus
+                        deleniti et quas numquam explicabo magni accusantium animi placeat qui! Quis.</p>
+                    <img class="mx-auto" src="./images/Frame.png" alt="">
+                </div>
+                <div
+                    class="text-center space-y-5 border-1 rounded md:rounded-none md:border-0 md:border-r-1 md:border-b-1 lg:border-b-0 border-gray-300 p-16">
+                    <img class="mx-auto" src="./images/divorce.png" alt="">
+                    <h1 class="text-4xl font-extrabold text-zinc-700 title-font">Divorce Law</h1>
+                    <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus
+                        deleniti et quas numquam explicabo magni accusantium animi placeat qui! Quis.</p>
+                    <img class="mx-auto" src="./images/Frame.png" alt="">
+                </div>
+                <div
+                    class="text-center space-y-5 border-1 rounded md:rounded-none md:border-0 md:border-b-1 lg:border-b-0 border-gray-300 p-16">
+                    <img class="mx-auto" src="./images/tax.png" alt="">
+                    <h1 class="text-4xl font-extrabold text-zinc-700 title-font">Tax Law</h1>
+                    <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus
+                        deleniti et quas numquam explicabo magni accusantium animi placeat qui! Quis.</p>
+                    <img class="mx-auto" src="./images/Frame.png" alt="">
+                </div>
+            </div>
+        </div>
+
+        <!-- what our client say -->
+        <div class="mb-20">
+            <div class="max-w-3xl mx-auto text-center space-y-5 mb-20">
+                <h1 class="text-5xl font-extrabold title-font text-zinc-800">What Our Client Say</h1>
+                <p class="text-gray-500">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci minus quam
+                    ullam nihil vero corporis sed libero omnis unde numquam doloremque culpa, </p>
+            </div>
+            <div class="carousel w-full h-[550px] rounded-">
+                <!-- slder-1 -->
+                <div id="slide1" class="carousel-item relative w-full bg-stone-800 bg-opacity-70 bg-blend-overlay"
+                    style="background-image: url('./images/slider-1.jpg'); background-size: cover;">
+                    <div class="w-full h-full flex items-center justify-center">
+                        <div class="max-w-4xl text-center">
+                            <div class="avatar">
+                                <div class="ring-primary ring-offset-base-100 w-24 rounded-full ring-2 ring-offset-2">
+                                    <img
+                                        src="https://www.shutterstock.com/image-photo/passport-photo-portrait-young-man-260nw-2437772333.jpg" />
+                                </div>
+                            </div>
+                            <h1 class="text-2xl font-extrabold text-white title-font">Awlad Hossain</h1>
+                            <h3 class="text-base text-gray-300">UIX Designer</h3>
+                            <br>
+                            <p class="text-gray-300">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+                                temporibus repellendus porro ea dolorem quas, culpa dolor fuga soluta. Ut distinctio
+                                quas ad voluptas dolores iste autem. Mollitia, consequuntur. Illo consequatur laudantium
+                                porro, exercitationem est sapiente quidem veritatis dolores quae aliquam a. Soluta velit
+                                dolores in ea tempora hic ex!</p>
+                        </div>
+                    </div>
+                    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                        <a href="#slide3" class="text-white">❮</a>
+                        <a href="#slide2" class="text-white">❯</a>
+                    </div>
+                </div>
+
+                <!-- slider-2 -->
+                <div id="slide2" class="carousel-item relative w-full bg-stone-800 bg-opacity-70 bg-blend-overlay"
+                    style="background-image: url('./images/slider-2.jpg'); background-size: cover;">
+                    <div class="w-full h-full flex items-center justify-center">
+                        <div class="max-w-4xl text-center">
+                            <div class="avatar">
+                                <div class="ring-primary ring-offset-base-100 w-24 rounded-full ring-2 ring-offset-2">
+                                    <img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY0_sy5dSQ_44g7lnT3Cp2lS34AEEM-m5oKw&s" />
+                                </div>
+                            </div>
+                            <h1 class="text-2xl font-extrabold text-white title-font">Jakaria Khan</h1>
+                            <h3 class="text-base text-gray-300">Graphic Designer</h3>
+                            <br>
+                            <p class="text-gray-300">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+                                temporibus repellendus porro ea dolorem quas, culpa dolor fuga soluta. Ut distinctio
+                                quas ad voluptas dolores iste autem. Mollitia, consequuntur. Illo consequatur laudantium
+                                porro, exercitationem est sapiente quidem veritatis dolores quae aliquam a. Soluta velit
+                                dolores in ea tempora hic ex!</p>
+                        </div>
+                    </div>
+                    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                        <a href="#slide1" class="text-white">❮</a>
+                        <a href="#slide3" class="text-white">❯</a>
+                    </div>
+                </div>
+
+                <!-- slider-3 -->
+                <div id="slide3" class="carousel-item relative w-full bg-stone-800 bg-opacity-70 bg-blend-overlay"
+                    style="background-image: url('./images/slider-3.jpg'); background-size: cover;">
+                    <div class="w-full h-full flex items-center justify-center">
+                        <div class="max-w-4xl text-center">
+                            <div class="avatar">
+                                <div class="ring-primary ring-offset-base-100 w-24 rounded-full ring-2 ring-offset-2">
+                                    <img
+                                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoLA03BHH3M9CWtkCQC1kYlXJUL4_i_uFgvg&s" />
+                                </div>
+                            </div>
+                            <h1 class="text-2xl font-extrabold text-white title-font">Shofiqul Islam</h1>
+                            <h3 class="text-base text-gray-300">Web Designer</h3>
+                            <br>
+                            <p class="text-gray-300">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime
+                                temporibus repellendus porro ea dolorem quas, culpa dolor fuga soluta. Ut distinctio
+                                quas ad voluptas dolores iste autem. Mollitia, consequuntur. Illo consequatur laudantium
+                                porro, exercitationem est sapiente quidem veritatis dolores quae aliquam a. Soluta velit
+                                dolores in ea tempora hic ex!</p>
+                        </div>
+                    </div>
+                    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                        <a href="#slide2" class="text-white">❮</a>
+                        <a href="#slide1" class="text-white">❯</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ section -->
+        <div class="mb-20">
+            <div class="max-w-3xl mx-auto text-center space-y-5 mb-20">
+                <h1 class="text-5xl font-extrabold title-font text-zinc-800">Frequently Asked Any Questions</h1>
+                <p class="text-gray-500">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci minus quam
+                    ullam nihil vero corporis sed libero omnis unde numquam doloremque culpa, </p>
+            </div>
+            <div class="lg:flex lg:flex-row-reverse gap-3 items-center justify-center px-5">
+                <div class="lg:flex-1 mb-10 lg:mb-0">
+                    <img class="mx-auto" src="./images/faq.png" alt="">
+                </div>
+                <div class="lg:flex-1 space-y-8">
+                    <div class="collapse collapse-plus bg-zinc-300 border border-base-300">
+                        <input type="radio" name="my-accordion-3" checked="checked" />
+                        <div class="collapse-title font-semibold">1. How do I create an account?</div>
+                        <div class="collapse-content text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Minus labore voluptates recusandae. Dignissimos praesentium impedit reiciendis vero
+                            assumenda quaerat magni iusto aperiam necessitatibus rerum? Ab sint molestiae fugiat facilis
+                            iure similique minus aperiam sed dolore vel, quas laborum eum nostrum.</div>
+                    </div>
+                    <div class="collapse collapse-plus bg-zinc-300 border border-base-300">
+                        <input type="radio" name="my-accordion-3" checked="checked" />
+                        <div class="collapse-title font-semibold">2. How do I create an account?</div>
+                        <div class="collapse-content text-sm">Click the "Sign Up" button in the top right corner and
+                            follow the registration process.</div>
+                    </div>
+                    <div class="collapse collapse-plus bg-zinc-300 border border-base-300">
+                        <input type="radio" name="my-accordion-3" checked="checked" />
+                        <div class="collapse-title font-semibold">3. How do I create an account?</div>
+                        <div class="collapse-content text-sm">Click the "Sign Up" button in the top right corner and
+                            follow the registration process.</div>
+                    </div>
+                    <div class="collapse collapse-plus bg-zinc-300 border border-base-300">
+                        <input type="radio" name="my-accordion-3" checked="checked" />
+                        <div class="collapse-title font-semibold">4. How do I create an account?</div>
+                        <div class="collapse-content text-sm">Click the "Sign Up" button in the top right corner and
+                            follow the registration process.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact With Us section -->
+        <div class="px-5 mb-20">
+            <div class="max-w-3xl mx-auto text-center space-y-5 mb-20">
+                <h1 class="text-5xl font-extrabold title-font text-zinc-800">Contact With Us</h1>
+                <p class="text-gray-500">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci minus quam
+                    ullam nihil vero corporis sed libero omnis unde numquam doloremque culpa, </p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="bg-zinc-300 grid grid-cols-2">
+                    <div
+                        class=" text-center px-10 py-10 border-b-1 border-r-1 border-gray-700 flex items-center justify-center">
+                        <div class="space-y-1">
+                            <img class="mx-auto" src="./images/location.png" alt="">
+                            <h2 class="text-2xl font-extrabold title-font">Address</h2>
+                            <p class="text-gray-500">A108 Adam Street,</p>
+                            <p class="text-gray-500">New York, NY 535022</p>
+                        </div>
+                    </div>
+                    <div class="px-10 py-10 text-center border-b-1 border-gray-700 flex items-center justify-center">
+                        <div class="space-y-1">
+                            <img class="mx-auto" src="./images/call.png" alt="">
+                            <h2 class="text-2xl font-extrabold title-font">Call Us</h2>
+                            <p class="text-gray-500">+88 01750 00 00 00</p>
+                            <p class="text-gray-500">+88 01750 00 00 00</p>
+                        </div>
+                    </div>
+                    <div class="px-10 py-10 text-center border-r-1 border-gray-700 flex items-center justify-center">
+                        <div class="space-y-1">
+                            <img class="mx-auto" src="./images/email.png" alt="">
+                            <h2 class="text-2xl font-extrabold title-font">Email Us</h2>
+                            <p class="text-gray-500">info@gmail.com</p>
+                            <p class="text-gray-500">info@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="px-10 py-10 text-center flex items-center justify-center">
+                        <div class="space-y-1">
+                            <img class="mx-auto" src="./images/time.png" alt="">
+                            <h2 class="text-2xl font-extrabold title-font">Working Hours</h2>
+                            <p class="text-gray-500">Mon-Fri: 9AM to 5PM</p>
+                            <p class="text-gray-500">Sunday: 9AM to 1 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col lg:justify-between gap-5 ">
+                    <input type="text" placeholder="Your Name" class="input border-none bg-zinc-300 p-6 w-full " />
+                    <input type="text" placeholder="Your Email" class="input border-none bg-zinc-300 p-6 w-full" />
+                    <input type="text" placeholder="Subject" class="input border-none bg-zinc-300 p-6 w-full" />
+                    <textarea class="textarea input border-none bg-zinc-300 p-6 resize-none w-full h-30 "
+                        placeholder="Your Massage"></textarea>
+                    <button class="btn bg-[#B68C5A] text-white py-5 font-semibold text-xl">Send Message</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-black">
+        <div class="lg:max-w-[1170px] mx-auto">
+            <footer class="footer sm:footer-horizontal text-white text-base-content p-10">
+                <nav class="w-64">
+                    <h6 class="footer-title">Services</h6>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi recusandae quia, natus atque quae labore obcaecati nemo doloremque fuga deleniti!</p>
+                </nav>
+                <nav>
+                    <h6 class="footer-title">Company</h6>
+                    <a class="link link-hover">About us</a>
+                    <a class="link link-hover">Contact</a>
+                    <a class="link link-hover">Jobs</a>
+                    <a class="link link-hover">Press kit</a>
+                </nav>
+                <nav>
+                    <h6 class="footer-title">Legal</h6>
+                    <a class="link link-hover">Terms of use</a>
+                    <a class="link link-hover">Privacy policy</a>
+                    <a class="link link-hover">Cookie policy</a>
+                </nav>
+                <form>
+                    <h6 class="footer-title">Newsletter</h6>
+                    <fieldset class="w-80">
+                        <label>Enter your email address</label>
+                        <div class="join">
+                            <input type="text" placeholder="username@site.com" class="input input-bordered join-item" />
+                            <button class="btn btn-primary join-item">Subscribe</button>
+                        </div>
+                    </fieldset>
+                </form>
+            </footer>
+        </div>
+    </footer>
 </body>
+
 </html>
